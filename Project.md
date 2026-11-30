@@ -2,7 +2,7 @@
 
 | # | Project Name | Domain | Duration | Team Size | Frontend / Backend / DB |
 |---|---|---|---|---|---|
-| 1 | **NECTARERP** – Cloud-Native Hospital & Clinical ERP Platform | Healthcare | 6 Months | 7 Members | React / Java (Maven) / MongoDB |
+| 1 | **NectarERP** – Cloud-Native Hospital & Clinical ERP Platform | Healthcare | 6 Months | 7 Members | React / Java (Maven) / MongoDB |
 | 2 | **Finserv Digital** – Security Hardened Kubernetes Platform | FinTech / Banking | 4–6 Months | 6–7 Members | Angular or React / Java Spring Boot / PostgreSQL |
 | 3 | **Lenderflow** – Infrastructure Cost Optimization System | FinTech / Digital Lending | 4 Months | 6 Members | React / Node.js or Python / PostgreSQL & Redis |
 | 4 | **Novapay** – Zero-Downtime CI/CD Pipeline | FinTech / Digital Payments | 5 Months | 7 Members | React / Java or Go / PostgreSQL & Kafka |
@@ -12,7 +12,7 @@
 
 ## Detailed Project Specifications
 
-### 1. NECTARERP – Cloud-Native Hospital & Clinical ERP Platform
+### 1. NectarERP – Cloud-Native Hospital & Clinical ERP Platform
 * **Domain:** Healthcare Domain
 * **Project Type:** Scratch -> Development (Greenfield Hospital & Clinical ERP)
 * **Project Requirement:** Build a scalable, cloud-native healthcare ERP platform from scratch to digitize patient records, appointments, and hospital billing workflows with automated CI/CD deployments.
